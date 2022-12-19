@@ -14,5 +14,9 @@ Under the rotating wind pressure and blow, peanut kernels and broken peanut shel
 ![Screenshot (9)](https://user-images.githubusercontent.com/119323309/208433428-66a6fd39-2117-4e31-833d-f87fed91f270.png)
 
 ### complete project video-https://youtu.be/JicEh4yx9vE
+|SL.NO|COMPONENTS USED|WORKING PRINCIPLE|LINKS|
+|-----|---------------|-----------------|-----|
+|1|SERVO MOTOR|
+![Servo-Motor](https://user-images.githubusercontent.com/119323309/208442531-890b4f28-9c10-44e6-a598-23d5243d9551.jpg)
 
 
