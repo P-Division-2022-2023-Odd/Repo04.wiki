@@ -19,8 +19,7 @@ A home food outlet prepares peanuts  and stores them in plastic bottles. Because
 |1| Weight of Machine::|                It should be easy to carry and transportable|
 |2|	Time of usage :: |                    The machine should work fine for at least  hours|
 |3|	 Cost ::     |                                 Machine should be built within Rs.5000|
-|4|	 No of bottle to be capped ::    | The machine should cap 1/4kg per minute|
-|5|	Materials to be used :|: Materials used to build, must be non toxic and light weight|
+|4|	Materials to be used :|: Materials used to build, must be non toxic and light weight|
 ## 1.3 Identifying Client's Objectives
 |Sl.No|	Objectives|
 |-----|-----------|
@@ -35,18 +34,19 @@ A home food outlet prepares peanuts  and stores them in plastic bottles. Because
 |01	|Machine should be less weighted.|
 02	|Dimensions 30cm*30cm*30cm|
 |03|	Machine should peal at least 1/4kgs per minute.|
-04	|Machie should bear 20-25 kgs in  30 minute
-05	Machine should peal 1peanut  at a time.
-06The machine should work for 1 HRS continuously.
-07	Machine should be durable for 4-5 uses 
-08	It must be made up of non-toxic material. 
-09	Cost of the machine should be within Rs-5000
+|04	|Machine should bear 20-25 kgs in  30 minute|
+|05	|Machine should peal 1peanut  at a time.|
+|06|The machine should work for 1 HRS continuously.|
+|07	|Machine should be durable for 4-5 uses |
+|08|	It must be made up of non-toxic material.| 
+|09|	Cost of the machine should be within Rs-5000|
 
 
-Sl.No	Functions
-01	Peal the peanuts
-02	pealing is done clean and tightly to ensure safety.
-03	indicate that process has been completed to the user
-04	Should Detect the peanuts 
-05	Detect the pealing of machine
-06	Hold seprated peanuts
+|Sl.No|	Functions|
+|-----|----------|
+|01|	Peal the peanuts|
+|02	|pealing is done clean and tightly to ensure safety.|
+|03	|indicate that process has been completed to the user|
+|04	|Should Detect the peanuts| 
+|05	|Detect the pealing of machine|
+|06|	Hold seprated peanuts|
