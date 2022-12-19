@@ -1,5 +1,5 @@
-PROBLEM DEFINITION
-Need statement:
+# PROBLEM DEFINITION
+## Need statement:
 A home food outlet prepares peanuts  and stores them in plastic bottles. Because of increasing demand, the owner wishes to go for automatic peanut pealing machine . 4.1 Question and Answers
 |Sl.No|	Questions|	Answer|	Objective/Function/Constraint|
 |-----|----------|------------|------------------------------|
@@ -13,7 +13,7 @@ A home food outlet prepares peanuts  and stores them in plastic bottles. Because
 |8.|	What other features are expected?|	It should notify the user|	Function|
 |9.	|How much can machine cost|	5000	|Constraint|
 
-# 1.2 Basic Survey and requirements
+## 1.2 Basic Survey and requirements
 |Sl.No|	Observation from Surveys|	Requirements|
 |-----|-------------------------|-------------------|
 |1| Weight of Machine::|                It should be easy to carry and transportable|
@@ -30,7 +30,7 @@ A home food outlet prepares peanuts  and stores them in plastic bottles. Because
 ## Problem definition version 1.1 :- Design a automatic peanut pealing machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly
 1.4 Identify constraints
 |Sl.No|	Constraints|
-
+|-----|------------|
 |01	|Machine should be less weighted.|
 02	|Dimensions 30cm*30cm*30cm|
 |03|	Machine should peal at least 1/4kgs per minute.|
