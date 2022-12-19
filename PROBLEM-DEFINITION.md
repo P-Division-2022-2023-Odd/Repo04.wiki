@@ -28,7 +28,7 @@ A home food outlet prepares peanuts  and stores them in plastic bottles. Because
 |03|	Machine should be hygienic.|
 |04|	Machine should be User-friendly.|
 ## Problem definition version 1.1 :- Design a automatic peanut pealing machine, which is able to do accurate and hygienic capping process, it should be portable and user-friendly
-1.4 Identify constraints
+## 1.4 Identify constraints
 |Sl.No|	Constraints|
 |-----|------------|
 |01	|Machine should be less weighted.|
@@ -41,7 +41,7 @@ A home food outlet prepares peanuts  and stores them in plastic bottles. Because
 |08|	It must be made up of non-toxic material.| 
 |09|	Cost of the machine should be within Rs-5000|
 
-
+## Identify functions
 |Sl.No|	Functions|
 |-----|----------|
 |01|	Peal the peanuts|
