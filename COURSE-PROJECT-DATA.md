@@ -11,6 +11,7 @@ Peanut peeling machine is one of the most important tools for agricultural devel
 
 Under the rotating wind pressure and blow, peanut kernels and broken peanut shells through the aperture of the screen (peanut first shelling with a large hole sieve threshing, after cleaning, replaced small hole screen mesh to conduct the second shelling). At this time, peanut shell and kernel suffer the blowing effect of rotating fan. The peanut shell with light weight is blown out of the machine, the peanut particles are screened by vibrating screen to achieve the purpose of cleaning.
 ## PROTOTYPE PROJECT
+![Screenshot (9)](https://user-images.githubusercontent.com/119323309/208433428-66a6fd39-2117-4e31-833d-f87fed91f270.png)
 
-
+### complete project video-https://youtu.be/JicEh4yx9vE
 
