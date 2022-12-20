@@ -18,4 +18,8 @@ Sl.No | Functions
 11 | Move peanuts to withdrawal section
 12 | Release the Peanuts
 13 | Indicate process completion
+## FUNCTION TREE
+
+![Screenshot (13)](https://user-images.githubusercontent.com/119323309/208641491-37fc89a0-dec3-4ffd-b4d5-8e3636ab3d63.png)
+
 
