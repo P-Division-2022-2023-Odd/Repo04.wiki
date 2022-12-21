@@ -68,6 +68,16 @@
 |USE OF STANDARD PARTS|-| NO HIGH QUALITY PARTS ARE USED 
 |COST|++|COST IS MUCH LESS THAN DATUM
 
+## SELECTED DESIGN
+
+
+![sekected](https://user-images.githubusercontent.com/119431825/208808462-39e9b2a6-3f2c-4b52-9240-0a6b1f55259f.jpeg)
+
+
+
+
+## FUNCTIONAL CLUSTERING
+
 ![image1](https://user-images.githubusercontent.com/119431825/208807717-a78ed74e-cc24-40b4-ba69-810eb068ac73.jpeg)
 
 
